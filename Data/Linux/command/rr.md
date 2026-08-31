@@ -11,7 +11,7 @@ record replay
 
 # What does rr do
 
-exact interfate as gdb, but record every thing, so the program can execute in reverse order
+exact interface as gdb, but record every thing, so the program can execute in reverse order
 
 # What does man **NOT** do
 
