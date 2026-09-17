@@ -14,4 +14,5 @@ source:
 | ----- | --------------------------- |
 | **n** | check syntax (** not error) |
 | **u** | check undefine variable     |
+| x     | debug                       |
 
