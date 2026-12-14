@@ -1,5 +1,9 @@
 {
   "enabledCssSnippets": [
     "callout"
-  ]
+  ],
+  "textFontFamily": "Noto Mono",
+  "interfaceFontFamily": "Times,TeX Gyre Bonum,Helvetica",
+  "theme": "obsidian",
+  "showRibbon": true
 }
